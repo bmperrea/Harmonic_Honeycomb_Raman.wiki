@@ -1,0 +1,6 @@
+Welcome to the Harmonic_Honeycomb_Raman wiki!
+
+This is the codebase companion to Brent Perreault's PhD work in theoretical condensed matter physics. The work is focused on  modeling the results of light scattering experiments for an exotic type of system/material/quantum state called a spin liquid. Specifically, for a Kitaev quantum spin liquid based on [Kitaev's honeycomb lattice model](http://arxiv.org/abs/cond-mat/0506438) and generalizations to 3D lattices. The work is described in papers [1](http://arxiv.org/abs/1507.01639), [2](http://arxiv.org/abs/1601.02623), as well as some work in progress. It is also described on [my site at UMN](https://www.physics.umn.edu/people/perreault.html). Much of the code is also available through the [UMN library digital conservancy](http://conservancy.umn.edu/handle/11299/174405).
+
+The code here is written in Matlab for use directly from the Matlab command line. My hope is that with a general understanding of the results and goals of the papers, one could take the functions written here and run them, getting plots for the specific model that I implemented. Then, given a similar problem of computing correlation functions of quadratic fermionic Hamiltonians one could adapt this code to your work.
+ 
